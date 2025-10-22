@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>주사위 숫자 맞히기 게임</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>🎲 주사위 숫자 맞히기</h1>
+
+    <section class="game">
+      <p class="desc">1에서 6 사이 숫자를 맞혀보세요. <strong>정답이면 보너스 포인트!</strong></p>
+
+      <div class="controls">
+        <label for="guess">예상 숫자</label>
+        <input id="guess" type="number" min="1" max="6" value="3" />
+        <button id="rollBtn">던지기</button>
+        <button id="resetBtn" class="ghost">초기화</button>
+      </div>
+
+      <div class="dice-area" aria-live="polite">
+        <div id="diceFace" class="dice">-</div>
+        <p id="result" class="result">아직 던지지 않았습니다.</p>
+      </div>
+
+      <div class="stats">
+        <p>시도: <span id="tries">0</span></p>
+        <p>맞힌 횟수: <span id="wins">0</span></p>
+      </div>
+
+      <div class="history">
+        <h2>기록</h2>
+        <ul id="historyList"></ul>
+      </div>
+    </section>
+
+    <footer>
+      <p>간단한 HTML/CSS/JS 예제 — GitHub에 업로드해 바로 실행할 수 있습니다.</p>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
